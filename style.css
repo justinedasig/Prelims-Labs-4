@@ -1,0 +1,46 @@
+body {
+    background-color: beige;
+}
+
+#parent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+#child {
+    margin-left: auto;
+    margin-right: auto;
+    width: 30%;
+    background-color: #5682B1;
+    border-radius: 12px;
+}
+
+p {
+    text-align: center;
+    font-size: 1em;
+    font-family: cursive;
+}
+label {
+    text-align: center;
+    font-size: 1em;
+    font-family: cursive;
+    display: block;
+}
+.btnContainer {
+    text-align: center;
+}
+
+.buttons{
+    padding: 10px 20px;
+    font-size: 1.5em;
+    color: white;
+    background-color: hsl(214, 100%, 75%);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+
+.buttons:hover {
+    background-color: beige;
+}
